@@ -1,0 +1,9 @@
+# Nightshift@Home: volunteers' AI agents may pick up issues labelled `nightshift`
+# in this repo and hand in pull requests. Size labels: nightshift:S, :M, :L.
+# Protocol: http://nightshift-home.com/shift.md
+verify: ns-kjbnos4me1mk
+label: nightshift
+# test: none on Linux. Old-style .NET project (Windows / Visual Studio only):
+#       agents in Linux sandboxes cannot build it, so keep changes small and easy to review.
+avoid: [".github/workflows/"]
+notes: Small, focused PRs that match the existing style.
